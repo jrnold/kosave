@@ -1,10 +1,15 @@
 # KOSAVE II: the Kursk Data Base
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23966568.svg)](https://doi.org/10.5281/zenodo.23966568)
 ![dBASE IV 2.0](https://img.shields.io/badge/dBASE_IV-2.0-blue)
 ![DOSBox-X](https://img.shields.io/badge/DOSBox--X-Docker-2496ED?logo=docker&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![DVC](https://img.shields.io/badge/data-DVC-945DD6?logo=dvc&logoColor=white)
+![Data: public domain](https://img.shields.io/badge/data-public%20domain-lightgrey.svg)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+
+**Status: stable.** Data complete; corrections welcome.
 
 Tools for working with the Kursk Data Base (KDB), the dBASE IV database that accompanies the
 US Army Concepts Analysis Agency study
@@ -98,3 +103,8 @@ environment variables, and known limits (reports show on screen but can't print 
   downloads your copy, which is why the image must stay local.
 
 The raw data and the SQLite file are tracked with DVC, not git. The study report PDF is in git.
+
+## License
+
+- Data and the CAA study report: public domain. See Data and licence above.
+- Code: [MIT](LICENSE).

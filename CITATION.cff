@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: "KOSAVE II: the Kursk Data Base"
+type: dataset
+authors:
+  - family-names: Arnold
+    given-names: Jeffrey B.
+doi: 10.5281/zenodo.23966568
+repository-code: https://github.com/jrnold/kosave
+keywords:
+  - Kursk
+  - military history
+  - wargaming
+  - operations research
+  - dBASE
+  - SQLite
+abstract: >-
+  Tools for working with the Kursk Data Base (KDB), the dBASE IV database that accompanies the US Army
+  Concepts Analysis Agency study Kursk Operation Simulation and Validation Exercise, Phase II
+  (CAA-SR-98-7, September 1998). The KDB tracks the location, status and activity of every
+  division-size and larger unit on the Southern Front of the Battle of Kursk, 4 to 18 July 1943. The
+  repository holds the original distribution, a SQLite copy, and web reports ported to TypeScript.
+references:
+  - type: report
+    title: "Kursk Operation Simulation and Validation Exercise, Phase II (KOSAVE II)"
+    authors:
+      - name: U.S. Army Concepts Analysis Agency
+    number: CAA-SR-98-7
+    year: 1998
+    notes: DTIC ADA360311
